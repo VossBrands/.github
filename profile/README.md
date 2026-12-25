@@ -4,7 +4,7 @@
 
 Our public projects are designed to work together without becoming mandatory
 dependencies. Start with a practical scaffold, review it with reusable agent
-instructions, and inspect its static website signals before you ship.
+instructions, inspect its static website signals, and check local Git history before you ship.
 
 ## Public projects
 
@@ -15,6 +15,8 @@ instructions, and inspect its static website signals before you ship.
 | [Voss Launch Kit](https://github.com/VossBrands/launch-kit) | A dependency-free Node.js scaffold for a static product landing page, with local preview and explicit search-discovery gates. | [v0.1.0 prerelease](https://github.com/VossBrands/launch-kit/releases/tag/v0.1.0) |
 | [Voss CLI](https://github.com/VossBrands/cli) | A local, dependency-free command-line companion connecting the three tools; explicit trust for running local code. | [v0.1.0 prerelease](https://github.com/VossBrands/cli/releases/tag/v0.1.0) |
 
+| [Voss Release Guard](https://github.com/VossBrands/release-guard) | A local Git pre-publication scanner for suspected credential and privacy indicators in accessible refs and the staged index. | [v0.1.0 prerelease](https://github.com/VossBrands/release-guard/releases/tag/v0.1.0) |
+
 ## A suggested development workflow
 
 1. **Build:** use Launch Kit to generate a local scaffold with example data.
@@ -23,10 +25,10 @@ instructions, and inspect its static website signals before you ship.
 3. **Audit:** give Site Audit a local HTML file to inspect static search,
    accessibility, security-reference, and content signals. HTTP response headers
    remain unverified in local-file mode.
-4. **Ship deliberately:** review evidence and limitations, replace sample
+4. **Ship deliberately:** run Release Guard separately against a reviewed local Git checkout, keep its report private, review suspected indicators and limitations, replace sample
    content, and validate the deployment separately.
 
-Each tool remains independently usable. For a single local entry point, see the [Voss CLI quick start](https://github.com/VossBrands/cli#commands). The CLI can initialize a reviewed Launch Kit checkout, run its checks, request a local Site Audit report, and validate an Agent Skills catalog. It does not auto-install dependencies or deploy projects. Execution requires explicit trust in reviewed local code; it is not a sandbox.
+Each tool remains independently usable. For a single local entry point, see the [Voss CLI quick start](https://github.com/VossBrands/cli#commands). The CLI can initialize a reviewed Launch Kit checkout, run its checks, request a local Site Audit report, and validate an Agent Skills catalog. Release Guard is a separate tool, not yet integrated into Voss CLI. The CLI does not auto-install dependencies or deploy projects. Execution requires explicit trust in reviewed local code; it is not a sandbox.
 
 Each repository provides its own README, examples, license, and contribution guidance.
 
