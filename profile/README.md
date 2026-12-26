@@ -15,6 +15,7 @@ instructions, inspect its static website signals, and check local Git history be
 | [Voss Launch Kit](https://github.com/VossBrands/launch-kit) | A dependency-free Node.js scaffold for a static product landing page, with local preview and explicit search-discovery gates. | [v0.1.0 prerelease](https://github.com/VossBrands/launch-kit/releases/tag/v0.1.0) |
 | [Voss CLI](https://github.com/VossBrands/cli) | A local, dependency-free command-line companion connecting the three tools; explicit trust for running local code. | [v0.1.0 prerelease](https://github.com/VossBrands/cli/releases/tag/v0.1.0) |
 | [Voss Release Guard](https://github.com/VossBrands/release-guard) | A local Git pre-publication scanner for suspected credential and privacy indicators in accessible refs and the staged index. | [v0.1.0 prerelease](https://github.com/VossBrands/release-guard/releases/tag/v0.1.0) |
+| [Voss Decision Studio](https://github.com/VossBrands/voss-decision-studio) | A local-first technical decision workbench for transparent weighted comparisons, sensitivity analysis, and regression checks. | [Live demo](https://vossbrands.github.io/voss-decision-studio/) · [v0.2.0 prerelease](https://github.com/VossBrands/voss-decision-studio/releases/tag/v0.2.0) |
 
 ## A suggested development workflow
 
@@ -42,7 +43,7 @@ Each repository provides its own README, examples, license, and contribution gui
 
 ## Status, contributions, and security
 
-The public catalog is early-stage. Its **v0.1.0 prereleases are experimental**;
+The public catalog is early-stage. Its **prereleases are experimental**;
 review each project's documented scope before using it. Static checks and local
 tests do not certify production security, accessibility, search rankings, or AI
 citations.
